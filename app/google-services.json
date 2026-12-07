@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "607383969387",
+    "project_id": "unicah-08907",
+    "storage_bucket": "unicah-08907.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607383969387:android:a155a8d88877d36f239b2e",
+        "android_client_info": {
+          "package_name": "com.example.jh_08907_fr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB05E9GgScm9M1ndVnNQVYBwxS0KeGFD74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
